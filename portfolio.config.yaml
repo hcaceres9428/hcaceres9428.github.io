@@ -111,39 +111,41 @@ experience:
       - Gestión ágil con SCRUM y Jira
       - Implementación ERP ICEBERG
 
-  - company: "Agralba S.A. / Gestisol S.A.S."
-    role: "Auxiliar Logístico y de Facturación"
-    period: "Agosto 2021 – Noviembre 2023"
-    description: |
-      Revisión, validación y facturación de pedidos y mercancía entrante,
-      asegurando exactitud documental. Control de inventarios y apoyo operativo
-      en procesos de alistamiento (picking y packing).
-    highlights:
-      - Control de inventarios
-      - Facturación y validación documental
-      - Picking y packing
-
-  - company: "Almacontact (Campaña Latam Airlines)"
-    role: "Asesor de Servicio al Cliente"
+    - company: "Almacontact (Campaña Latam Airlines)"
+    role: "Asesor de Servicio al Cliente y Soporte Funcional"
     period: "Mayo 2018 – Noviembre 2020"
     description: |
       Gestión integral de atención al cliente vía telefónica para ventas, cambios,
       devoluciones y reclamaciones. Soporte funcional y acompañamiento a usuarios
-      en el uso de la plataforma web, escalando casos complejos.
+      en el uso de la plataforma web (registro, redención de puntos y consulta de
+      políticas), documentando casos y escalando incidencias complejas.
     highlights:
-      - Atención al cliente telefónica
-      - Soporte funcional de plataforma web
-      - Gestión de reclamaciones
+      - Soporte funcional a usuarios en plataforma web
+      - Gestión y documentación de casos
+      - Comunicación asertiva y orientación al usuario
+
+  - company: "Agralba S.A. / Gestisol S.A.S."
+    role: "Auxiliar de Control Documental y Facturación"
+    period: "Agosto 2021 – Noviembre 2023"
+    description: |
+      Revisión, validación y facturación de pedidos y mercancía entrante,
+      asegurando exactitud documental y trazabilidad de registros. Control de
+      inventarios y apoyo en procesos operativos de alistamiento (picking y packing),
+      aplicando atención al detalle y cumplimiento de protocolos.
+    highlights:
+      - Validación documental y trazabilidad de registros
+      - Control de inventarios y exactitud de datos
+      - Cumplimiento de protocolos operativos
 
   - company: "Exela (TCC)"
     role: "Auxiliar Logístico"
     period: "Abril 2016 – Abril 2017"
     description: |
-      Apoyo operativo en procesos de ruta, cargue, descargue, entrega y recogida
-      de mercancía.
+      Apoyo operativo en procesos de ruta, cargue, descargue, entrega y recogida de
+      mercancía, cumpliendo protocolos de tiempo y registro de información.
     highlights:
-      - Operación logística
-      - Procesos de ruta y entrega
+      - Cumplimiento de protocolos operativos
+      - Registro y control de información
 
 # ── Projects ───────────────────────────────────────────────────────────
 projects:
