@@ -204,7 +204,7 @@ export function Navbar({ theme, onToggleTheme, topOffset }: NavbarProps) {
                     : 'text-muted-foreground hover:text-foreground hover:bg-secondary'
                 }`}
               >
-                More
+                Más
                 <motion.span
                   animate={{ rotate: moreOpen ? 180 : 0 }}
                   transition={{ duration: 0.18 }}
