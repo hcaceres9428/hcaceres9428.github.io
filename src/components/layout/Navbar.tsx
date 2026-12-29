@@ -20,7 +20,7 @@ interface NavbarProps {
 
 const SECTION_LABELS: Record<string, string> = {
   about: 'Acerca de mí',
-  stats: 'Stats',
+  stats: 'Métricas',
   skills: 'Habilidades',
   languages: 'Idioma',
   experience: 'Experiencia',
@@ -323,7 +323,7 @@ export function Navbar({ theme, onToggleTheme, topOffset }: NavbarProps) {
               data-testid="button-download-resume-nav"
             >
               <Download size={13} />
-              Resume
+              Resumen
             </a>
           ) : (
             <a
