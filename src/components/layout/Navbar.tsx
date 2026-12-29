@@ -19,17 +19,17 @@ interface NavbarProps {
 }
 
 const SECTION_LABELS: Record<string, string> = {
-  about: 'About',
+  about: 'Acerca de mí',
   stats: 'Stats',
-  skills: 'Skills',
-  languages: 'Languages',
-  experience: 'Experience',
-  projects: 'Projects',
-  education: 'Education',
-  certifications: 'Certifications',
-  publications: 'Publications',
+  skills: 'Habilidades',
+  languages: 'Idioma',
+  experience: 'Experiencia',
+  projects: 'Projectos',
+  education: 'Educación',
+  certifications: 'Certificaciones',
+  publications: 'Publicaciones',
   testimonials: 'Testimonials',
-  contact: 'Contact',
+  contact: 'Contactame',
 };
 
 const allNavLinks = config.sections
