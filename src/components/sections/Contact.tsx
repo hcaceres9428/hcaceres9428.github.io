@@ -124,7 +124,7 @@ export function Contact() {
                   htmlFor="contact-name"
                   className="text-muted-foreground text-xs font-medium tracking-wide"
                 >
-                  Your name
+                  Tu nombre
                 </label>
                 <input
                   id="contact-name"
@@ -132,7 +132,7 @@ export function Contact() {
                   required
                   value={name}
                   onChange={(e) => setName(e.target.value)}
-                  placeholder="Your Name"
+                  placeholder="Tu nombre"
                   className="border-border bg-background text-foreground placeholder:text-muted-foreground focus:ring-primary/40 focus:border-primary/40 w-full rounded-xl border px-4 py-3 text-sm transition-colors focus:ring-1 focus:outline-none"
                 />
               </div>
@@ -141,7 +141,7 @@ export function Contact() {
                   htmlFor="contact-email"
                   className="text-muted-foreground text-xs font-medium tracking-wide"
                 >
-                  Your email
+                  Tu correo
                 </label>
                 <input
                   id="contact-email"
@@ -149,7 +149,7 @@ export function Contact() {
                   required
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  placeholder="Your email"
+                  placeholder="Tu correo"
                   className="border-border bg-background text-foreground placeholder:text-muted-foreground focus:ring-primary/40 focus:border-primary/40 w-full rounded-xl border px-4 py-3 text-sm transition-colors focus:ring-1 focus:outline-none"
                 />
               </div>
@@ -159,7 +159,7 @@ export function Contact() {
                 htmlFor="contact-message"
                 className="text-muted-foreground text-xs font-medium tracking-wide"
               >
-                Message
+                Mensaje
               </label>
               <textarea
                 id="contact-message"
@@ -167,7 +167,7 @@ export function Contact() {
                 rows={5}
                 value={message}
                 onChange={(e) => setMessage(e.target.value)}
-                placeholder="Tell me about your project or opportunity…"
+                placeholder="Cuéntame sobre tu proyecto u oportunidad…"
                 className="border-border bg-background text-foreground placeholder:text-muted-foreground focus:ring-primary/40 focus:border-primary/40 w-full resize-none rounded-xl border px-4 py-3 text-sm transition-colors focus:ring-1 focus:outline-none"
               />
             </div>
@@ -195,16 +195,16 @@ export function Contact() {
                 ? 'Sending…'
                 : hasEndpoint
                   ? 'Send message'
-                  : 'Open in email app'}
+                  : 'Enviar correo'}
             </button>
             {!hasEndpoint && (
               <p className="text-muted-foreground text-center text-xs">
-                Opens your email client with the message pre-filled.{' '}
+                Abre tu correo con el mensaje listo para enviar.{' '}
                 <a
                   href={`mailto:${config.email}`}
                   className="text-primary underline-offset-2 hover:underline"
                 >
-                  Or email directly →
+                  O escríbeme directamente →
                 </a>
               </p>
             )}
@@ -302,7 +302,7 @@ export function Contact() {
               data-testid="button-download-resume-footer"
             >
               <Download size={14} />
-              Download Resume
+              Descargar currículum
             </a>
             <button
               onClick={() => setShareOpen(true)}
@@ -310,7 +310,7 @@ export function Contact() {
               data-testid="button-share-resume-footer"
             >
               <Share2 size={14} />
-              Share Portfolio
+              Compartir mi portafolio
             </button>
           </motion.div>
 
