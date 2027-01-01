@@ -221,7 +221,7 @@ function BrowserMockup() {
         </div>
         <div className="mb-3 inline-flex items-center gap-1.5 rounded-full border border-emerald-500/20 bg-emerald-500/10 px-3 py-1 text-[11px] font-medium text-emerald-600 dark:text-emerald-400">
           <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-500" />
-          Open to Opportunities
+          Disponible a Oportunidades
         </div>
         <h2 className="text-foreground mb-1 font-serif text-2xl font-medium sm:text-3xl">
           Jane Doe
@@ -231,10 +231,10 @@ function BrowserMockup() {
         </p>
         <div className="mb-6 flex items-center justify-center gap-3">
           <div className="bg-primary text-primary-foreground rounded-full px-5 py-2 text-xs font-medium">
-            View My Work
+            Mi trabajo
           </div>
           <div className="border-border text-foreground rounded-full border px-5 py-2 text-xs font-medium">
-            View Resume
+            Mi CV
           </div>
         </div>
         <div className="flex flex-wrap justify-center gap-2">
