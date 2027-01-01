@@ -1,193 +1,187 @@
 {
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
   "basics": {
-    "name": "Git Vitae",
-    "label": "Portfolio-Resume Engineer",
-    "image": "https://api.dicebear.com/9.x/fun-emoji/svg?seed=Alex&mouth[]=wideSmile&radius=12",
-    "email": "git-vitae@proton.me",
-    "phone": "",
-    "summary": "I'm a full-stack engineer with 5+ years of experience building products\nthat people love. I specialize in React, Node.js, and distributed systems.\nWhen I'm not coding, I'm hiking trails or experimenting with new coffee\nbrewing methods.\n",
+    "name": "Herson Andrés Cáceres Gamboa",
+    "label": "Tecnólogo en Análisis y Desarrollo de Software | Soporte TI & QA",
+    "image": "/avatar.jpeg",
+    "email": "andrescaceres.9428@gmail.com",
+    "phone": "+57 301 215 4640",
+    "summary": "Soy Tecnólogo en Análisis y Desarrollo de Software con experiencia en soporte\ntécnico a usuarios, aseguramiento de calidad (QA/Testing) y servicio al\ncliente. Cuento con sólida capacidad analítica y de aprendizaje activo para\ndiagnosticar incidencias de hardware y software, ejecutar pruebas funcionales\nen entornos ágiles (SCRUM) y gestionar requerimientos técnicos mediante\nherramientas como Jira. Actualmente me desempeño como Auxiliar de Soporte\nTécnico en E-GLOBAL (Metro de Medellín), aportando soluciones oportunas,\ndocumentadas y orientadas al usuario final.\n",
     "location": {
-      "city": "San Francisco",
-      "region": "CA"
+      "city": "Medellín",
+      "region": "Antioquia"
     },
     "profiles": [
       {
         "network": "GitHub",
-        "url": "https://github.com/yourusername",
-        "username": "yourusername"
+        "url": "https://github.com/hcaceres9428",
+        "username": "hcaceres9428"
       },
       {
         "network": "LinkedIn",
-        "url": "https://linkedin.com/in/yourusername",
-        "username": "yourusername"
+        "url": "https://www.linkedin.com/in/herson-cáceres-gamboa-176b9a232",
+        "username": "herson-cáceres-gamboa-176b9a232"
       }
     ]
   },
   "work": [
     {
-      "name": "Acme Corp",
-      "position": "Senior Full-Stack Engineer",
-      "startDate": "2022",
-      "endDate": "",
-      "summary": "Led migration of monolithic Rails app to microservices.\nReduced p99 latency by 60%. Mentored a team of 4 engineers.\n",
+      "name": "E-GLOBAL (Metro de Medellín)",
+      "position": "Auxiliar de Soporte Técnico",
+      "startDate": "Septiembre 2025",
+      "endDate": "Actualidad",
+      "summary": "Atención y resolución de requerimientos técnicos de usuarios finales bajo\nprotocolos y normativa vigente. Diagnóstico, registro y seguimiento de\nincidentes y solicitudes de soporte informático. Gestión y operación de\nherramientas corporativas de soporte y documentación técnica.\n",
       "highlights": [
-        "Microservices migration",
-        "60% latency reduction",
-        "Team leadership"
+        "Soporte a usuarios finales",
+        "Diagnóstico y seguimiento de incidentes",
+        "Documentación técnica"
       ]
     },
     {
-      "name": "Startup XYZ",
-      "position": "Software Engineer",
-      "startDate": "2020",
-      "endDate": "2022",
-      "summary": "Built real-time collaboration features for a SaaS platform serving\n50k users. Owned the entire frontend from scratch.\n",
+      "name": "Fundación Universitaria Católica del Norte",
+      "position": "Aseguramiento de la Calidad y Tester (QA - Tester)",
+      "startDate": "Enero 2024",
+      "endDate": "Julio 2024",
+      "summary": "Ejecución de pruebas funcionales, exploratorias y de regresión en proyectos\nde desarrollo de software, documentando y reportando incidencias para\nasegurar la calidad del producto. Planificación y seguimiento de tareas bajo\nmetodología SCRUM utilizando Jira Software. Migración y creación de\nplantillas documentales en el ERP ICEBERG.\n",
       "highlights": [
-        "Real-time collaboration",
-        "50k users",
-        "Frontend ownership"
+        "QA Manual y pruebas de regresión",
+        "Gestión ágil con SCRUM y Jira",
+        "Implementación ERP ICEBERG"
       ]
     },
     {
-      "name": "Freelance",
-      "position": "Web Developer",
-      "startDate": "2018",
-      "endDate": "2020",
-      "summary": "Delivered 20+ web projects for small businesses and agencies across\ne-commerce, marketing, and internal tools.\n",
+      "name": "Almacontact (Campaña Latam Airlines)",
+      "position": "Asesor de Servicio al Cliente y Soporte Funcional",
+      "startDate": "Mayo 2018",
+      "endDate": "Noviembre 2020",
+      "summary": "Gestión integral de atención al cliente vía telefónica para ventas, cambios,\ndevoluciones y reclamaciones. Soporte funcional y acompañamiento a usuarios\nen el uso de la plataforma web (registro, redención de puntos y consulta de\npolíticas), documentando casos y escalando incidencias complejas.\n",
       "highlights": [
-        "20+ projects",
-        "E-commerce",
-        "Internal tools"
+        "Soporte funcional a usuarios en plataforma web",
+        "Gestión y documentación de casos",
+        "Comunicación asertiva y orientación al usuario"
+      ]
+    },
+    {
+      "name": "Agralba S.A. / Gestisol S.A.S.",
+      "position": "Auxiliar de Control Documental y Facturación",
+      "startDate": "Agosto 2021",
+      "endDate": "Noviembre 2023",
+      "summary": "Revisión, validación y facturación de pedidos y mercancía entrante,\nasegurando exactitud documental y trazabilidad de registros. Control de\ninventarios y apoyo en procesos operativos de alistamiento (picking y packing),\naplicando atención al detalle y cumplimiento de protocolos.\n",
+      "highlights": [
+        "Validación documental y trazabilidad de registros",
+        "Control de inventarios y exactitud de datos",
+        "Cumplimiento de protocolos operativos"
+      ]
+    },
+    {
+      "name": "Exela (TCC)",
+      "position": "Auxiliar Logístico",
+      "startDate": "Abril 2016",
+      "endDate": "Abril 2017",
+      "summary": "Apoyo operativo en procesos de ruta, cargue, descargue, entrega y recogida de\nmercancía, cumpliendo protocolos de tiempo y registro de información.\n",
+      "highlights": [
+        "Cumplimiento de protocolos operativos",
+        "Registro y control de información"
       ]
     }
   ],
   "education": [
     {
-      "institution": "University of California, Berkeley",
-      "area": "B.S. Computer Science",
+      "institution": "Servicio Nacional de Aprendizaje (SENA)",
+      "area": "Tecnología en Análisis y Desarrollo de Software",
       "studyType": "",
-      "startDate": "2014",
-      "endDate": "2018"
+      "startDate": "Julio 2024",
+      "endDate": ""
+    },
+    {
+      "institution": "Politécnico INDES",
+      "area": "Técnico Operador de Sistemas Teleinformáticos y Aplicaciones Multimedia",
+      "studyType": "",
+      "startDate": "Diciembre 2014",
+      "endDate": ""
     }
   ],
   "skills": [
     {
-      "name": "Frontend",
+      "name": "QA y Metodologías",
       "keywords": [
-        "React",
-        "TypeScript",
-        "Next.js",
-        "Tailwind CSS",
-        "Framer Motion"
+        "QA Manual",
+        "Pruebas funcionales",
+        "Pruebas exploratorias",
+        "Pruebas de regresión",
+        "Reporte de bugs",
+        "SCRUM"
       ]
     },
     {
-      "name": "Backend",
+      "name": "Herramientas de Gestión y ERP",
       "keywords": [
-        "Node.js",
-        "Express",
-        "PostgreSQL",
-        "Redis",
-        "GraphQL"
+        "Jira Software",
+        "ERP ICEBERG",
+        "Microsoft Office"
       ]
     },
     {
-      "name": "DevOps",
+      "name": "Soporte TI",
       "keywords": [
-        "Docker",
-        "AWS",
-        "CI/CD",
-        "Kubernetes",
-        "Terraform"
+        "Mantenimiento de hardware",
+        "Mantenimiento de software",
+        "Instalación de SO",
+        "Configuración de periféricos",
+        "Soporte a usuarios"
       ]
     },
     {
-      "name": "Tools",
+      "name": "Competencias Blandas",
       "keywords": [
-        "Git",
-        "Figma",
-        "Jest",
-        "Storybook",
-        "Datadog"
+        "Resolución de problemas",
+        "Comunicación asertiva",
+        "Atención al detalle",
+        "Aprendizaje continuo",
+        "Orientación al cliente"
       ]
     }
   ],
   "projects": [
     {
-      "name": "OpenDesk",
-      "description": "An open-source project management tool built with React and Go. 2.3k GitHub stars. Real-time updates via WebSockets.",
+      "name": "Portafolio Profesional Web",
+      "description": "Sitio web personal desarrollado y desplegado con GitHub Pages, estructurado en secciones de perfil, experiencia, educación y habilidades técnicas.",
       "keywords": [
-        "React",
-        "Go",
-        "WebSockets",
-        "PostgreSQL"
+        "GitHub Pages",
+        "GitVitae",
+        "YAML",
+        "Git"
       ],
-      "url": "https://opendesk.example.com"
+      "url": "https://hcaceres9428.github.io/hcaceres9428.github.io"
     },
     {
-      "name": "CodeLens",
-      "description": "VS Code extension that uses AI to generate inline documentation. 10k+ installs from the marketplace.",
+      "name": "Proyecto QA – Pruebas Funcionales y de Regresión",
+      "description": "Diseño y ejecución de casos de prueba funcionales y de regresión en entorno ágil SCRUM, documentando bugs y evidencias en Jira Software.",
       "keywords": [
-        "TypeScript",
-        "OpenAI",
-        "VS Code API"
+        "QA Manual",
+        "Jira",
+        "SCRUM",
+        "Pruebas de regresión"
       ],
-      "url": "https://github.com/yourusername/codelens"
+      "url": ""
     },
     {
-      "name": "PriceWatch",
-      "description": "Browser extension that tracks price history on e-commerce sites and alerts users to drops.",
+      "name": "Soporte Técnico y Diagnóstico de Incidentes",
+      "description": "Diagnóstico, registro y seguimiento de incidentes de hardware y software en E-GLOBAL (Metro de Medellín) bajo protocolos corporativos.",
       "keywords": [
-        "JavaScript",
-        "Chrome API",
-        "Node.js"
+        "Soporte TI",
+        "Hardware",
+        "Software",
+        "Documentación"
       ],
-      "url": "https://pricewatch.example.com"
-    },
-    {
-      "name": "Logbook",
-      "description": "A minimalist journaling app with end-to-end encryption. Built in a weekend. 500+ users.",
-      "keywords": [
-        "React Native",
-        "SQLite",
-        "Crypto"
-      ],
-      "url": "https://github.com/yourusername/logbook"
-    }
-  ],
-  "certificates": [
-    {
-      "name": "AWS Certified Solutions Architect – Associate",
-      "issuer": "Amazon Web Services",
-      "date": "2023",
-      "url": "https://aws.amazon.com/verification"
-    },
-    {
-      "name": "Professional Scrum Master I",
-      "issuer": "Scrum.org",
-      "date": "2022",
-      "url": "https://www.scrum.org/certificates"
-    },
-    {
-      "name": "Google Professional Data Engineer",
-      "issuer": "Google Cloud",
-      "date": "2021",
       "url": ""
     }
   ],
+  "certificates": [],
   "languages": [
     {
-      "language": "English",
-      "fluency": "Native"
-    },
-    {
-      "language": "Spanish",
-      "fluency": "Conversational"
-    },
-    {
-      "language": "Mandarin",
-      "fluency": "Basic"
+      "language": "Español",
+      "fluency": "Nativo"
     }
   ]
 }

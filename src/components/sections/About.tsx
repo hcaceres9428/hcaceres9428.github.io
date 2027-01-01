@@ -112,16 +112,16 @@ export function About() {
     config.stats.length > 0
       ? config.stats.slice(0, 4)
       : [
-          { label: 'Years Experience', value: 5, prefix: '', suffix: '+' },
-          { label: 'Projects Shipped', value: 20, prefix: '', suffix: '+' },
+          { label: 'Años de experiencia', value: 5, prefix: '', suffix: '+' },
+          { label: 'Proyectos realizados', value: 20, prefix: '', suffix: '+' },
           {
-            label: 'Technologies',
+            label: 'Tecnologías',
             value: config.skills.reduce((acc, s) => acc + s.items.length, 0),
             prefix: '',
             suffix: '+',
           },
           {
-            label: 'Cups of Coffee',
+            label: 'Tazas de café',
             value: '∞' as unknown as number,
             prefix: '',
             suffix: '',
@@ -156,7 +156,7 @@ export function About() {
               viewport={{ once: true, margin: '-80px' }}
               className="section-heading text-foreground mb-6 text-4xl leading-tight md:text-5xl"
             >
-              La persona detras
+              La persona detrás
               <br />
               <em className="font-light not-italic">del teclado.</em>
             </motion.h2>
@@ -210,7 +210,7 @@ export function About() {
               >
                 <div className="text-muted-foreground mb-3 flex items-center gap-1.5 font-mono text-xs font-medium tracking-widest uppercase">
                   <Globe size={12} />
-                  Languages
+                  Idiomas
                 </div>
                 <div className="flex flex-wrap gap-2">
                   {config.languages.map((lang) => (

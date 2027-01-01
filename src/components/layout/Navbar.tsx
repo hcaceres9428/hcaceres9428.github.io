@@ -22,14 +22,14 @@ const SECTION_LABELS: Record<string, string> = {
   about: 'Acerca de mí',
   stats: 'Métricas',
   skills: 'Habilidades',
-  languages: 'Idioma',
+  languages: 'Idiomas',
   experience: 'Experiencia',
-  projects: 'Projectos',
+  projects: 'Proyectos',
   education: 'Educación',
   certifications: 'Certificaciones',
   publications: 'Publicaciones',
-  testimonials: 'Testimonials',
-  contact: 'Contactame',
+  testimonials: 'Testimonios',
+  contact: 'Conectemos',
 };
 
 const allNavLinks = config.sections
@@ -276,7 +276,7 @@ export function Navbar({ theme, onToggleTheme, topOffset }: NavbarProps) {
           <button
             onClick={() => setShareOpen(true)}
             className="border-border hover:border-primary/40 bg-secondary/50 hover:bg-secondary text-muted-foreground hover:text-foreground rounded-full border p-2 transition-all"
-            aria-label="Share portfolio"
+            aria-label="Compartir portafolio"
             data-testid="button-share-nav"
           >
             <Share2 size={16} />
@@ -285,7 +285,7 @@ export function Navbar({ theme, onToggleTheme, topOffset }: NavbarProps) {
           <button
             onClick={onToggleTheme}
             className="border-border hover:border-primary/40 bg-secondary/50 hover:bg-secondary text-muted-foreground hover:text-foreground overflow-hidden rounded-full border p-2 transition-all"
-            aria-label="Toggle theme"
+            aria-label="Cambiar tema"
             data-testid="button-toggle-theme"
           >
             <AnimatePresence mode="wait" initial={false}>
@@ -323,7 +323,7 @@ export function Navbar({ theme, onToggleTheme, topOffset }: NavbarProps) {
               data-testid="button-download-resume-nav"
             >
               <Download size={13} />
-              Resume
+              Currículum
             </a>
           ) : (
             <a
@@ -339,7 +339,7 @@ export function Navbar({ theme, onToggleTheme, topOffset }: NavbarProps) {
           <button
             className="text-muted-foreground hover:text-foreground hover:bg-secondary rounded-md p-2 transition-colors md:hidden"
             onClick={() => setMobileOpen(!mobileOpen)}
-            aria-label="Toggle menu"
+            aria-label="Abrir o cerrar menú"
             data-testid="button-mobile-menu"
           >
             <AnimatePresence mode="wait" initial={false}>
@@ -418,7 +418,7 @@ export function Navbar({ theme, onToggleTheme, topOffset }: NavbarProps) {
                   download={config.resumeFileName || 'resume.pdf'}
                   className="text-primary hover:bg-accent flex items-center gap-2 rounded-md px-3 py-3 text-xs font-medium tracking-widest uppercase transition-colors"
                 >
-                  <Download size={13} /> Download Resume
+                  <Download size={13} /> Descargar currículum
                 </a>
               ) : (
                 <a
@@ -426,7 +426,7 @@ export function Navbar({ theme, onToggleTheme, topOffset }: NavbarProps) {
                   onClick={() => setMobileOpen(false)}
                   className="text-primary hover:bg-accent flex items-center gap-2 rounded-md px-3 py-3 text-xs font-medium tracking-widest uppercase transition-colors"
                 >
-                  <Download size={13} /> View Resume
+                  <Download size={13} /> Ver currículum
                 </a>
               )}
             </div>

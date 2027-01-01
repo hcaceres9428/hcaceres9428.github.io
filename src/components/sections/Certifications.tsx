@@ -29,7 +29,7 @@ export function Certifications() {
           viewport={{ once: true, margin: '-80px' }}
           className="section-heading text-foreground mb-10 text-4xl md:text-5xl"
         >
-          Credentials & Badges
+          Certificados y credenciales
         </motion.h2>
 
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -49,7 +49,7 @@ export function Certifications() {
                 {cert.badgeUrl ? (
                   <img
                     src={cert.badgeUrl}
-                    alt={`${cert.title} badge`}
+                    alt={`Insignia de ${cert.title}`}
                     className="bg-secondary h-14 w-14 shrink-0 rounded-xl object-contain p-1"
                     onError={(e) => {
                       // Fallback to icon if image fails to load
@@ -107,7 +107,7 @@ export function Certifications() {
                     rel="noopener noreferrer"
                     className="text-primary flex items-center gap-1 text-xs hover:underline"
                   >
-                    Verify <ExternalLink size={11} />
+                    Verificar <ExternalLink size={11} />
                   </a>
                 )}
               </div>

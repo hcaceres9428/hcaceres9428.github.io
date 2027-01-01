@@ -127,7 +127,7 @@ export function GitHubStats() {
               className="text-muted-foreground hover:text-primary inline-flex items-center gap-2 text-sm font-medium transition-colors"
             >
               <FaGithub size={16} />
-              View profile
+              Ver perfil
               <ExternalLink size={12} />
             </motion.a>
           )}
@@ -180,7 +180,7 @@ export function GitHubStats() {
             className="border-border bg-background rounded-2xl border p-8"
           >
             <p className="text-muted-foreground mb-6 font-mono text-xs font-medium tracking-widest uppercase">
-              Top languages
+              Lenguajes principales
             </p>
 
             {loading ? (

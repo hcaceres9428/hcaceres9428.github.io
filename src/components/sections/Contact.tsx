@@ -29,20 +29,21 @@ export function Contact() {
   const [status, setStatus] = useState<FormStatus>('idle');
 
   const hasEndpoint = !!config.contactFormEndpoint;
-  const contactHeading = config.contactHeading ?? 'Get In Touch';
-  const contactTitle = config.contactTitle ?? 'Let’s work\ntogether.';
+  const contactHeading = config.contactHeading ?? 'Hablemos de oportunidades';
+  const contactTitle =
+    config.contactTitle ?? 'Las buenas conexiones\nabren caminos.';
   const contactDescription =
     config.contactDescription ??
-    'Open to new opportunities. Whether you have a role in mind or just want to connect — my inbox is always open.';
+    'Creo en el valor de las conexiones auténticas y la comunicación clara. Si buscas sumar experiencia en soporte TI, QA o desarrollo, conversemos.';
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
     if (!name || !email || !message) return;
 
     if (!hasEndpoint) {
-      const subject = encodeURIComponent(`Message from ${name}`);
+      const subject = encodeURIComponent(`Mensaje de ${name}`);
       const body = encodeURIComponent(
-        `Name: ${name}\nEmail: ${email}\n\n${message}`
+        `Nombre: ${name}\nCorreo: ${email}\n\n${message}`
       );
       window.open(`mailto:${config.email}?subject=${subject}&body=${body}`);
       return;
@@ -175,13 +176,13 @@ export function Contact() {
             {status === 'success' && (
               <div className="flex items-center gap-2 rounded-xl border border-green-500/30 bg-green-500/10 px-4 py-3 text-sm text-green-600 dark:text-green-400">
                 <CheckCircle size={16} className="shrink-0" />
-                Message sent! I&rsquo;ll get back to you soon.
+                ¡Mensaje enviado! Me pondré en contacto pronto.
               </div>
             )}
             {status === 'error' && (
               <div className="flex items-center gap-2 rounded-xl border border-red-500/30 bg-red-500/10 px-4 py-3 text-sm text-red-600 dark:text-red-400">
                 <AlertCircle size={16} className="shrink-0" />
-                Something went wrong — please try emailing directly.
+                Ocurrió un error; por favor escríbeme directamente.
               </div>
             )}
 
@@ -192,9 +193,9 @@ export function Contact() {
             >
               <Send size={15} />
               {status === 'sending'
-                ? 'Sending…'
+                ? 'Enviando…'
                 : hasEndpoint
-                  ? 'Send message'
+                  ? 'Enviar mensaje'
                   : 'Enviar correo'}
             </button>
             {!hasEndpoint && (
@@ -296,13 +297,19 @@ export function Contact() {
             className="flex flex-wrap items-center justify-center gap-3"
           >
             <a
-              href={config.resumeUrl}
-              download={config.resumeFileName}
+              href={config.resumeUrl || '#/resume'}
+              download={
+                config.resumeUrl
+                  ? config.resumeFileName || 'resume.pdf'
+                  : undefined
+              }
               className="border-border text-foreground hover:bg-secondary hover:border-primary/40 flex items-center gap-2 rounded-xl border px-5 py-2.5 text-sm font-medium transition-all"
               data-testid="button-download-resume-footer"
             >
               <Download size={14} />
-              Descargar currículum
+              {config.resumeUrl
+                ? 'Descargar currículum'
+                : 'Ver y guardar como PDF'}
             </a>
             <button
               onClick={() => setShareOpen(true)}

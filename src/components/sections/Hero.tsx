@@ -224,11 +224,11 @@ export function Hero() {
           className="flex flex-wrap items-center justify-center gap-3"
         >
           <a
-            href="#projects"
+            href="#contact"
             className="bg-primary text-primary-foreground rounded-xl px-7 py-3 text-sm font-medium tracking-wide transition-opacity hover:opacity-90"
             data-testid="button-view-work"
           >
-            Mi trabajo
+            Conectemos
           </a>
           <a
             href="#/resume"
@@ -236,7 +236,7 @@ export function Hero() {
             data-testid="button-view-resume"
           >
             <Download size={14} />
-            Mi Currículum
+            Mi currículum
           </a>
         </motion.div>
       </motion.div>
@@ -253,7 +253,7 @@ export function Hero() {
             ?.scrollIntoView({ behavior: 'smooth' })
         }
         className="text-muted-foreground hover:text-foreground absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce rounded-full p-2 transition-colors"
-        aria-label="Scroll down"
+        aria-label="Ir a la siguiente sección"
         data-testid="button-scroll-down"
       >
         <ArrowDown size={18} />

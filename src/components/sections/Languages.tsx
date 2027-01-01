@@ -6,26 +6,31 @@ const fadeUp = fadeUpVariants(40, 0.7, 0.1);
 
 const LEVEL_DOTS: Record<string, number> = {
   native: 4,
+  nativo: 4,
   fluent: 3,
+  avanzado: 3,
   conversational: 2,
+  intermedio: 2,
   basic: 1,
+  básico: 1,
 };
 
 const LEVEL_LABEL: Record<string, string> = {
   native: 'Native',
+  nativo: 'Nativo',
   fluent: 'Fluent',
+  avanzado: 'Avanzado',
   conversational: 'Conversational',
+  intermedio: 'Intermedio',
   basic: 'Basic',
+  básico: 'Básico',
 };
 
 function ProficiencyDots({ level }: { level: string }) {
   const key = level.toLowerCase();
   const filled = LEVEL_DOTS[key] ?? 1;
   return (
-    <div
-      className="flex items-center gap-1.5"
-      aria-label={`${level} proficiency`}
-    >
+    <div className="flex items-center gap-1.5" aria-label={`Nivel: ${level}`}>
       {Array.from({ length: 4 }).map((_, i) => (
         <span
           key={i}
@@ -53,7 +58,7 @@ export function Languages() {
           viewport={{ once: true, margin: '-80px' }}
           className="text-primary mb-4 font-mono text-xs font-medium tracking-widest uppercase"
         >
-          Communication
+          Comunicación
         </motion.p>
         <motion.h2
           variants={fadeUp}
@@ -63,7 +68,7 @@ export function Languages() {
           viewport={{ once: true, margin: '-80px' }}
           className="section-heading text-foreground mb-14 text-4xl md:text-5xl"
         >
-          Languages
+          Idiomas
         </motion.h2>
 
         <div className="flex flex-wrap gap-4">

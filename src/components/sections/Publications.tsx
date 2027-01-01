@@ -6,11 +6,11 @@ import { fadeUpVariants } from '@/lib/animation';
 const fadeUp = fadeUpVariants(44, 0.75, 0.12);
 
 const TYPE_LABELS: Record<string, string> = {
-  journal: 'Journal',
-  conference: 'Conference',
+  journal: 'Revista',
+  conference: 'Conferencia',
   preprint: 'Preprint',
-  'book-chapter': 'Book Chapter',
-  workshop: 'Workshop',
+  'book-chapter': 'Capítulo de libro',
+  workshop: 'Taller',
 };
 
 export function Publications() {
@@ -28,7 +28,7 @@ export function Publications() {
           viewport={{ once: true, margin: '-80px' }}
           className="text-primary mb-4 font-mono text-xs font-medium tracking-widest uppercase"
         >
-          Research
+          Investigación
         </motion.p>
         <motion.h2
           variants={fadeUp}
@@ -38,7 +38,7 @@ export function Publications() {
           viewport={{ once: true, margin: '-80px' }}
           className="section-heading text-foreground mb-14 text-4xl md:text-5xl"
         >
-          Publications
+          Publicaciones
         </motion.h2>
 
         <div className="space-y-4">
@@ -117,7 +117,7 @@ export function Publications() {
                     target="_blank"
                     rel="noopener noreferrer"
                     className="border-border text-muted-foreground hover:text-primary hover:border-primary/40 hover:bg-primary/5 mt-0.5 flex-shrink-0 rounded-lg border p-2 opacity-0 transition-all group-hover:opacity-100"
-                    aria-label="Open publication"
+                    aria-label="Abrir publicación"
                   >
                     <ExternalLink size={14} />
                   </a>

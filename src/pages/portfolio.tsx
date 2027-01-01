@@ -89,7 +89,7 @@ function SectionWrapper({
                 className="flex items-center gap-1.5 text-green-500"
               >
                 <Check size={11} strokeWidth={2.5} />
-                Copied!
+                ¡Copiado!
               </motion.span>
             ) : (
               <motion.span

@@ -20,7 +20,7 @@ export function Projects() {
           viewport={{ once: true, margin: '-80px' }}
           className="text-primary mb-4 font-mono text-xs font-medium tracking-widest uppercase"
         >
-          Work
+          Portafolio
         </motion.p>
         <motion.h2
           variants={fadeUp}
@@ -30,7 +30,7 @@ export function Projects() {
           viewport={{ once: true, margin: '-80px' }}
           className="section-heading text-foreground mb-14 text-4xl md:text-5xl"
         >
-          Featured Projects
+          Proyectos destacados
         </motion.h2>
 
         {/* Featured — large cards */}
@@ -57,7 +57,7 @@ export function Projects() {
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-muted-foreground hover:text-foreground hover:bg-secondary rounded-lg p-2 transition-all"
-                      aria-label="GitHub repo"
+                      aria-label="Repositorio en GitHub"
                       data-testid={`link-repo-${project.name.toLowerCase()}`}
                     >
                       <Github size={16} />
@@ -69,7 +69,7 @@ export function Projects() {
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-muted-foreground hover:text-foreground hover:bg-secondary rounded-lg p-2 transition-all"
-                      aria-label="Live project"
+                      aria-label="Ver proyecto"
                       data-testid={`link-live-${project.name.toLowerCase()}`}
                     >
                       <ExternalLink size={16} />
@@ -105,7 +105,7 @@ export function Projects() {
               viewport={{ once: true, margin: '-60px' }}
               className="text-muted-foreground mb-6 font-mono text-xs font-medium tracking-widest uppercase"
             >
-              Other Projects
+              Otros proyectos
             </motion.h3>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {others.map((project, i) => (
@@ -141,7 +141,7 @@ export function Projects() {
                           target="_blank"
                           rel="noopener noreferrer"
                           className="text-muted-foreground hover:text-foreground rounded-md p-1.5 transition-colors"
-                          aria-label="Live"
+                          aria-label="Ver"
                         >
                           <ExternalLink size={14} />
                         </a>

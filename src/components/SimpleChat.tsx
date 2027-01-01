@@ -17,8 +17,8 @@ import {
 
 export function SimpleChat() {
   const MAX_CONVERSATION_PAIRS = 5; // Keep last 5 user/assistant exchanges
-  const greetingText = `Hi! I'm ${config.name}'s AI representative. Ask me anything about their experience, skills, or projects!`;
-  
+  const greetingText = `¡Hola! Soy el asistente de IA de ${config.name}. Pregúntame sobre su experiencia, habilidades o proyectos.`;
+
   const [messages, setMessages] = React.useState<ChatMessage[]>([
     {
       role: 'assistant',
@@ -62,7 +62,9 @@ export function SimpleChat() {
       let pageText = '';
 
       // Focus on main content areas
-      const mainContent = document.querySelector('main, .page-content, section:not([hidden])');
+      const mainContent = document.querySelector(
+        'main, .page-content, section:not([hidden])'
+      );
       if (mainContent) {
         pageText = mainContent.textContent?.trim() ?? '';
       }
@@ -70,9 +72,7 @@ export function SimpleChat() {
       // Limit to relevant portion
       const trimmedText = pageText.slice(0, 1500);
 
-      setPageContext(
-        `Current View: ${route}\n${trimmedText}`
-      );
+      setPageContext(`Vista actual: ${route}\n${trimmedText}`);
     };
 
     capturePageContext();
@@ -146,7 +146,7 @@ export function SimpleChat() {
         ...prev,
         {
           role: 'assistant',
-          content: `Sorry, I encountered an error: ${error instanceof Error ? error.message : 'Unknown error'}`,
+          content: `Lo siento, ocurrió un error: ${error instanceof Error ? error.message : 'Error desconocido'}`,
         },
       ]);
     } finally {
@@ -169,7 +169,7 @@ export function SimpleChat() {
 
   return (
     <div
-      className="bg-background flex h-[500px] min-h-0 w-full max-w-md flex-col overflow-hidden rounded-2xl border shadow-lg overscroll-contain"
+      className="bg-background flex h-[500px] min-h-0 w-full max-w-md flex-col overflow-hidden overscroll-contain rounded-2xl border shadow-lg"
       data-lenis-prevent
     >
       {/* Header */}
@@ -180,7 +180,7 @@ export function SimpleChat() {
               <Bot size={16} />
             </AvatarFallback>
           </Avatar>
-          <span className="text-sm font-semibold">AI Assistant</span>
+          <span className="text-sm font-semibold">Asistente de IA</span>
         </div>
         <Button
           variant="ghost"
@@ -199,10 +199,10 @@ export function SimpleChat() {
             <Loader2 size={16} className="animate-spin" />
             <span className="text-sm font-medium">
               {webLLMStatus.progress === 0
-                ? 'Initializing AI...'
+                ? 'Inicializando IA...'
                 : webLLMStatus.progress && webLLMStatus.progress < 100
-                  ? `Loading model: ${webLLMStatus.progress}%`
-                  : 'Finalizing setup...'}
+                  ? `Cargando modelo: ${webLLMStatus.progress}%`
+                  : 'Finalizando configuración...'}
             </span>
           </div>
           {webLLMStatus.progress !== undefined && webLLMStatus.progress > 0 && (
@@ -217,7 +217,7 @@ export function SimpleChat() {
             <X size={16} className="text-destructive mt-0.5" />
             <div>
               <p className="text-destructive text-sm font-medium">
-                AI Unavailable
+                IA no disponible
               </p>
               <p className="text-muted-foreground mt-1 text-xs">
                 {webLLMStatus.error}
@@ -230,15 +230,15 @@ export function SimpleChat() {
       {/* Disclaimer */}
       <div className="border-b border-amber-200 bg-amber-50 px-4 py-2 dark:border-amber-800/30 dark:bg-amber-900/20">
         <p className="text-xs text-amber-700 dark:text-amber-600">
-          ⚠️ <span className="font-medium">Disclaimer:</span> AI-generated
-          answers may contain errors. Please verify important information
-          independently.
+          ⚠️ <span className="font-medium">Aviso:</span> Las respuestas
+          generadas por IA pueden contener errores. Verifica la información
+          importante de forma independiente.
         </p>
       </div>
 
       {/* Message List */}
       <ScrollArea
-        className="min-h-0 flex-1 p-4 overscroll-contain"
+        className="min-h-0 flex-1 overscroll-contain p-4"
         viewportRef={scrollRef}
         data-lenis-prevent
       >
@@ -296,7 +296,7 @@ export function SimpleChat() {
               <div className="bg-muted text-muted-foreground max-w-[80%] rounded-2xl rounded-tl-none px-4 py-2 text-sm">
                 <div className="flex items-center gap-2">
                   <Loader2 size={14} className="animate-spin" />
-                  <span>Thinking...</span>
+                  <span>Pensando...</span>
                 </div>
               </div>
             </div>
@@ -316,10 +316,10 @@ export function SimpleChat() {
           <Input
             placeholder={
               webLLMStatus.status === 'error'
-                ? 'AI unavailable...'
+                ? 'IA no disponible...'
                 : webLLMStatus.status === 'loading'
-                  ? 'Loading AI model...'
-                  : `Ask about ${config.name}'s experience...`
+                  ? 'Cargando modelo de IA...'
+                  : `Pregunta por la experiencia de ${config.name}...`
             }
             value={input}
             onChange={(e) => setInput(e.target.value)}

@@ -216,12 +216,12 @@ export function ChangelogModal({ open, onClose }: Props) {
                   rel="noopener noreferrer"
                   className="text-muted-foreground hover:text-foreground flex items-center gap-1 text-xs transition-colors"
                 >
-                  View on GitHub <ExternalLink size={11} />
+                  Ver en GitHub <ExternalLink size={11} />
                 </a>
                 <button
                   onClick={onClose}
                   className="text-muted-foreground hover:text-foreground hover:bg-secondary rounded-lg p-1.5 transition-all"
-                  aria-label="Close"
+                  aria-label="Cerrar"
                 >
                   <X size={16} />
                 </button>

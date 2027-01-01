@@ -72,7 +72,7 @@ export function Stats() {
           viewport={{ once: true, margin: '-80px' }}
           className="text-primary mb-4 font-mono text-xs font-medium tracking-widest uppercase"
         >
-          By the numbers
+          Mi trayectoria en cifras
         </motion.p>
         <motion.h2
           variants={fadeUp}
@@ -82,7 +82,7 @@ export function Stats() {
           viewport={{ once: true, margin: '-80px' }}
           className="section-heading text-foreground mb-14 text-4xl md:text-5xl"
         >
-          At a Glance
+          Mi perfil profesional de un vistazo
         </motion.h2>
 
         <div

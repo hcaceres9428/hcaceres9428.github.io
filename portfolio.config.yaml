@@ -28,6 +28,9 @@ resumeTheme:
   classic: "emerald"
 
 contactFormEndpoint: ""
+contactHeading: "Hablemos de oportunidades"
+contactTitle: "Las buenas conexiones\nabren caminos."
+contactDescription: "Creo en el valor de las conexiones auténticas y la comunicación clara. Si buscas sumar experiencia en soporte TI, QA o desarrollo, conversemos."
 
 # ── Section visibility ─────────────────────────────────────────────────
 sections:
@@ -69,7 +72,7 @@ stats:
 
 # ── Languages ──────────────────────────────────────────────────────────
 languages:
-  - { name: "Español", level: "Native" }
+  - { name: "Español", level: "Nativo" }
 
 # ── Skills ─────────────────────────────────────────────────────────────
 skills:

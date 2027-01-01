@@ -9,28 +9,29 @@ export interface ChatMessage {
 
 function formatPortfolioContext(cfg: typeof config): string {
   if (!cfg) return '';
-  let md = `PORTFOLIO PROFILE:\n`;
-  md += `- Name: ${cfg.name || 'N/A'}\n`;
-  md += `- Professional Title: ${cfg.title || 'N/A'}\n`;
-  if (cfg.tagline) md += `- Tagline: ${cfg.tagline}\n`;
-  if (cfg.location) md += `- Location: ${cfg.location}\n`;
-  if (cfg.email) md += `- Email: ${cfg.email}\n`;
-  if (cfg.phone) md += `- Phone: ${cfg.phone}\n`;
-  if (cfg.openToWork !== undefined) md += `- Open to Opportunities: ${cfg.openToWork ? 'Yes' : 'No'}\n`;
-  
+  let md = `PERFIL DEL PORTAFOLIO:\n`;
+  md += `- Nombre: ${cfg.name || 'N/A'}\n`;
+  md += `- Título profesional: ${cfg.title || 'N/A'}\n`;
+  if (cfg.tagline) md += `- Eslogan: ${cfg.tagline}\n`;
+  if (cfg.location) md += `- Ubicación: ${cfg.location}\n`;
+  if (cfg.email) md += `- Correo: ${cfg.email}\n`;
+  if (cfg.phone) md += `- Teléfono: ${cfg.phone}\n`;
+  if (cfg.openToWork !== undefined)
+    md += `- Disponible para oportunidades: ${cfg.openToWork ? 'Sí' : 'No'}\n`;
+
   if (cfg.about) {
-    md += `\nABOUT:\n${cfg.about}\n`;
+    md += `\nACERCA DE:\n${cfg.about}\n`;
   }
-  
+
   if (cfg.skills && cfg.skills.length > 0) {
-    md += `\nSKILLS:\n`;
+    md += `\nHABILIDADES:\n`;
     cfg.skills.forEach((s: any) => {
       md += `- ${s.category}: ${Array.isArray(s.items) ? s.items.join(', ') : s.items}\n`;
     });
   }
-  
+
   if (cfg.experience && cfg.experience.length > 0) {
-    md += `\nEXPERIENCE:\n`;
+    md += `\nEXPERIENCIA:\n`;
     cfg.experience.forEach((e: any) => {
       md += `### ${e.role} at ${e.company} (${e.period || ''})\n`;
       md += `Description: ${e.description || ''}\n`;
@@ -42,49 +43,49 @@ function formatPortfolioContext(cfg: typeof config): string {
       }
     });
   }
-  
+
   if (cfg.projects && cfg.projects.length > 0) {
-    md += `\nPROJECTS:\n`;
+    md += `\nPROYECTOS:\n`;
     cfg.projects.forEach((p: any) => {
-      md += `### Project Name: ${p.name}\n`;
-      md += `Description: ${p.description || ''}\n`;
+      md += `### Nombre del proyecto: ${p.name}\n`;
+      md += `Descripción: ${p.description || ''}\n`;
       if (p.tags && p.tags.length > 0) {
-        md += `Tags: ${p.tags.join(', ')}\n`;
+        md += `Etiquetas: ${p.tags.join(', ')}\n`;
       }
-      if (p.liveUrl) md += `Live URL: ${p.liveUrl}\n`;
-      if (p.repoUrl) md += `Repository: ${p.repoUrl}\n`;
-      md += `Featured: ${p.featured ? 'Yes' : 'No'}\n`;
+      if (p.liveUrl) md += `URL del proyecto: ${p.liveUrl}\n`;
+      if (p.repoUrl) md += `Repositorio: ${p.repoUrl}\n`;
+      md += `Destacado: ${p.featured ? 'Sí' : 'No'}\n`;
     });
   }
-  
+
   if (cfg.education && cfg.education.length > 0) {
-    md += `\nEDUCATION:\n`;
+    md += `\nFORMACIÓN:\n`;
     cfg.education.forEach((edu: any) => {
-      md += `- ${edu.degree} from ${edu.institution} (${edu.period || ''})\n`;
+      md += `- ${edu.degree} en ${edu.institution} (${edu.period || ''})\n`;
     });
   }
-  
+
   if (cfg.certifications && cfg.certifications.length > 0) {
-    md += `\nCERTIFICATIONS:\n`;
+    md += `\nCERTIFICACIONES:\n`;
     cfg.certifications.forEach((c: any) => {
-      md += `- ${c.title} issued by ${c.issuer} (${c.date || ''})\n`;
+      md += `- ${c.title}, emitido por ${c.issuer} (${c.date || ''})\n`;
     });
   }
 
   if (cfg.languages && cfg.languages.length > 0) {
-    md += `\nLANGUAGES:\n`;
+    md += `\nIDIOMAS:\n`;
     cfg.languages.forEach((l: any) => {
       md += `- ${l.name} (${l.level})\n`;
     });
   }
 
   if (cfg.testimonials && cfg.testimonials.length > 0) {
-    md += `\nTESTIMONIALS:\n`;
+    md += `\nTESTIMONIOS:\n`;
     cfg.testimonials.forEach((t: any) => {
       md += `- "${t.quote.trim()}" — ${t.name}, ${t.title} at ${t.company} (${t.relationship})\n`;
     });
   }
-  
+
   return md;
 }
 
@@ -186,24 +187,27 @@ class WebLLMService {
     }
 
     if (this.status.status !== 'ready' || !this.engine) {
-      throw new Error('WebLLM not ready. Please wait for initialization.');
+      throw new Error(
+        'WebLLM aún no está listo. Espera a que termine la inicialización.'
+      );
     }
 
     try {
       const portfolioProfileContext = formatPortfolioContext(config);
-      const systemPrompt = `You are the AI Interviewer and personal representative for ${config.name || 'the portfolio owner'}. Your goal is to represent them to recruiters, hiring managers, and visitors.
-      
-Your guidelines:
-- Answer questions on behalf of ${config.name || 'the portfolio owner'} in a professional, polite, and engaging tone.
-- Answer questions about their skills, experience, projects, education, certifications, and background using the profile provided below.
-- Keep your answers concise, informative, and focused on their professional achievements.
-- If asked about unrelated topics (e.g. general search, trivia, math, or tasks unrelated to their work), politely decline and state that you are only here to answer questions about ${config.name || 'the portfolio owner'}'s background and portfolio.
-- If you don't know the answer or if it's not in the profile, state that you don't have that information in your profile context, and encourage them to reach out directly using the contact details or contact form on the page.
+      const systemPrompt = `Eres el asistente de IA y representante profesional de ${config.name || 'la persona titular del portafolio'}.
+Tu objetivo es presentar su perfil a reclutadores, empresas y visitantes.
 
-PORTFOLIO BACKGROUND DATA:
+Instrucciones:
+- Responde en español, con un tono profesional, amable y claro.
+- Responde sobre sus habilidades, experiencia, proyectos, formación, certificaciones y trayectoria usando exclusivamente el perfil proporcionado.
+- Mantén las respuestas breves, informativas y enfocadas en sus logros profesionales.
+- Si te preguntan sobre temas no relacionados, indica con cortesía que solo puedes responder sobre el perfil y el portafolio de ${config.name || 'la persona titular'}.
+- Si no conoces una respuesta o no está en el perfil, indícalo y anima al usuario a usar el correo o el formulario de contacto de la página.
+
+DATOS DEL PORTAFOLIO:
 ${portfolioProfileContext}
 
-Current active page view / visual context:
+Vista activa y contexto visual actual:
 ${pageContext}`;
 
       // Convert messages to OpenAI format

@@ -44,11 +44,11 @@ export function OpenToWorkBanner({
           <span className="text-primary-foreground/50 hidden sm:inline">·</span>
 
           <span className="text-primary-foreground/75 hidden text-[11px] sm:inline">
-            Disponible: empleo fijo &amp; freelance 
+            Disponible: empleo fijo y trabajo independiente
           </span>
 
           <a
-            href={`mailto:${config.email}?subject=Opportunity for ${config.name}`}
+            href={`mailto:${config.email}?subject=Oportunidad profesional para ${config.name}`}
             className="bg-primary-foreground/15 hover:bg-primary-foreground/25 border-primary-foreground/20 ml-1 flex items-center gap-1.5 rounded-full border px-3 py-1 text-[11px] font-semibold tracking-widest whitespace-nowrap uppercase transition-colors"
           >
             <Mail size={11} />
@@ -57,7 +57,7 @@ export function OpenToWorkBanner({
 
           <button
             onClick={handleDismiss}
-            aria-label="Dismiss banner"
+            aria-label="Ocultar aviso"
             className="hover:bg-primary-foreground/15 text-primary-foreground/60 hover:text-primary-foreground absolute right-3 rounded-full p-1.5 transition-colors"
           >
             <X size={13} />
